@@ -141,11 +141,6 @@ The application automatically generates a human-readable explanation for every g
 
 ### Project Workflow
 
-Add Screenshot Here
-
-```text
-screenshots/workflow.png
-```
 
 ---
 
