@@ -1,0 +1,14 @@
+Table: customers
+
+customer_id
+customer_name
+city
+email
+
+Table: orders
+
+order_id
+customer_id
+product_name
+amount
+order_date
