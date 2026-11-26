@@ -109,39 +109,35 @@ Download SQL
 ```
 
 ---
-
 ## 🖼️ Application Screenshots
 
-### Home Page
+### 🏠 Home Page
 
-Add Screenshot Here
+The main interface where users can enter natural language questions and generate SQL queries using AI.
 
-```text
-<img width="2329" height="1078" alt="image" src="https://github.com/user-attachments/assets/58ada14e-4c62-4f34-a511-eb9342f7829e" />
+<img width="2329" height="1078" alt="Home Page" src="https://github.com/user-attachments/assets/58ada14e-4c62-4f34-a511-eb9342f7829e" />
 
+---
 
+### 💻 Generated SQL Output
 
-```
+The AI converts plain English questions into valid SQL queries in real time.
 
-### Generated SQL Output
+<img width="1881" height="882" alt="Generated SQL Query" src="https://github.com/user-attachments/assets/bc10cb1b-9a2e-4490-b89b-79523b983006" />
 
-Add Screenshot Here
+<br>
 
-```text
-<img width="1881" height="882" alt="image" src="https://github.com/user-attachments/assets/bc10cb1b-9a2e-4490-b89b-79523b983006" />
-<img width="2114" height="1022" alt="image" src="https://github.com/user-attachments/assets/bb333e1e-8ccf-4373-810d-50d367f85647" />
+<img width="2114" height="1022" alt="Generated SQL Output Example" src="https://github.com/user-attachments/assets/bb333e1e-8ccf-4373-810d-50d367f85647" />
 
+---
 
-```
+### 📘 AI SQL Explanation
 
-### AI SQL Explanation
+The application automatically generates a human-readable explanation for every generated SQL query, helping users understand the query logic.
 
-Add Screenshot Here
+<img width="2114" height="1022" alt="SQL Explanation" src="https://github.com/user-attachments/assets/8aca0b43-da92-4802-99d8-13c1cf928077" />
 
-```text
-<img width="2114" height="1022" alt="image" src="https://github.com/user-attachments/assets/8aca0b43-da92-4802-99d8-13c1cf928077" />
-
-```
+---
 
 ### Project Workflow
 
